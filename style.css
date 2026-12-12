@@ -1,0 +1,73 @@
+* {
+  font-family: DaddyTimeMono Nerd Font;
+  background-image: none;
+  box-shadow: none;
+  transition: 20ms;
+}
+
+window {
+  background-color: transparent;
+  background-size: cover;
+}
+
+button {
+  color: #ffffff;
+  font-size: 24px;
+
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: 10%;
+  
+  border-style: solid;
+  background-color: rgba(0,0,0, 0.5);
+  
+  border: 3px solid #3F3F3F;
+}
+
+
+button:active,
+button:hover {
+  border: 3px solid #0069d4;
+}
+
+#lock {
+  background-image: image(url("./icons/lock.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}
+
+#logout {
+  background-image: image(url("./icons/logout.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}
+
+#suspend {
+  background-image: image(url("./icons/suspend.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}
+
+#hibernate {
+  background-image: image(url("./icons/hibernate.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}
+
+#shutdown {
+  background-image: image(url("./icons/shutdown.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}
+
+#reboot {
+  background-image: image(url("./icons/reboot.png"));
+  margin: 10px;
+  background-position: center;
+  border-radius: 50px;
+}

@@ -1,0 +1,36 @@
+{
+    "label" : "lock",
+    "action" : "hyprlock",
+    "text" : "Lock [l]",
+    "keybind" : "l"
+}
+{
+    "label" : "hibernate",
+    "action" : "systemctl hibernate",
+    "text" : "Hibernate [h]",
+    "keybind" : "h"
+}
+{
+    "label" : "logout",
+    "action" : "killall -9 Hyprland sleep 2",
+    "text" : "logout [e]",
+    "keybind" : "e"
+}
+{
+    "label" : "shutdown",
+    "action" : "$HOME/.config/wlogout/shutdown.sh",
+    "text" : "Shutdown [s]",
+    "keybind" : "s"
+}
+{
+    "label" : "suspend",
+    "action" : "systemctl suspend; hyprlock",
+    "text" : "Sleep [u]",
+    "keybind" : "u"
+}
+{
+    "label" : "reboot",
+    "action" : "systemctl reboot",
+    "text" : "Reboot [r]",
+    "keybind" : "r"
+}
