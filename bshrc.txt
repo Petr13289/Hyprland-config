@@ -1,0 +1,19 @@
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+alias hc='code /home/El_Pepe/.config/hypr/hyprland.lua'
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+PS1='\[\e[38;2;0;255;0m\][\[\e[38;2;0;30;255m\]🐈 El_Pepe   \[\e[2D🐈‍⬛\]\[\e[38;2;0;255;0m\]]:\[\e[0m\] '
+alias c='clear'
+alias MEOW='fastfetch'
+cont() {
+	setsid "$1" >/dev/null 2>&1 &
+}
+. "$HOME/.cargo/env"
+
+
