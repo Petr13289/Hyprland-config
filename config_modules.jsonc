@@ -1,0 +1,139 @@
+{
+    "cpu": {
+        "interval": 1,
+        "format": "{usage:>2}% ",
+        "on-click": "~/.config/waybar/custom_modules/btop.sh"
+
+         
+    },
+    "clock": {
+        "interval": 1,
+        "format": " {:%H:%M}",
+        "tooltip-format": "{calendar}\n{:%a %d - %H:%M:%S}",
+        
+        	"calendar": {
+		        "format": {
+			        "today":      "<span color='#0069d4'><b>{}</b></span>"
+		}
+        },
+        "on-click": "~/.config/waybar/custom_modules/calendar1.sh"
+
+    },
+    "bluetooth": {
+	// "controller": "controller1", // specify the alias of the controller if there are more than 1 on the system
+	    "format": " {status}",
+	    "format-disabled": "", // an empty format will hide the module
+	    "format-connected": " {num_connections} connected",
+	    "tooltip-format": "{controller_alias}\t{controller_address}",
+	    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+	    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "on-click": "~/.config/waybar/custom_modules/overskride.sh"
+    },
+    "memory":{
+        "interval": 1,
+        "format":"{used:0.1f}Gib",
+        "on-click": "~/.config/waybar/custom_modules/btop.sh",
+        "tooltip": false
+
+    },
+    "network": {
+	"interface": "wlp11s0",
+	"format": "{ifname}",
+	"format-wifi": "({signalStrength}%) ",
+	"format-ethernet": "{ifname} ",
+	"format-disconnected": "",
+	"tooltip-format": "{ifname}",
+	"tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+	"tooltip-format-ethernet": "{ifname} ",
+	"tooltip-format-disconnected": "Disconnected",
+	"max-length": 50,
+    "on-click": "~/.config/waybar/custom_modules/wifi.sh"
+
+    },
+
+    "custom/power":{
+        "format": "⏻",
+        "tooltip": false,
+        "on-click": "~/.config/waybar/custom_modules/power.sh"
+    },
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-bluetooth": "{volume}% {icon}",
+        "format-muted": "",
+        "format-icons": {
+            "alsa_output.pci-0000_00_1f.3.analog-stereo": "",
+            "alsa_output.pci-0000_00_1f.3.analog-stereo-muted": "",
+            "headphone": "",
+            "hands-free": "󰂑",
+            "headset": "󰂑",
+            "phone": "",
+            "phone-muted": "",
+            "portable": "",
+            "car": "",
+            "default": ["", ""]
+        },
+        "on-click": "~/.config/waybar/custom_modules/pavucontrol.sh"
+        
+  
+    },
+    "group/KDECONNECT":{
+        "orientation": "horizontal",
+        "modules":[
+            "custom/KDE_connect_app",
+            "custom/KDE_connect_status"
+        ]
+    },
+    "custom/KDE_connect_status":{
+        "exec": "~/.config/waybar/custom_modules/KDE_connect/kde-connect-status.sh",
+        "tooltip": false,
+        "interval": 1,
+        "on-click": "~/.config/waybar/custom_modules/KDE_connect/kde-connect.sh"
+    },
+        "custom/KDE_connect_app":{
+        "format": "🀆 ",
+        "on-click": "~/.config/waybar/custom_modules/KDE_connect/kde-connect.sh",
+        "tooltip": false
+    },
+
+    "group/media": {
+        "orientation":"horizontal",
+        "modules": [
+            "custom/media-animation",
+            "custom/media-now-playing",
+            "custom/media-time"
+        ]
+    },
+    "custom/media-now-playing":{
+        "exec": "~/.config/waybar/custom_modules/media/media-now-playing.sh",
+        "escape": true,
+        "tooltip": false
+    },
+    "custom/media-animation":{
+        "exec": "~/.config/waybar/custom_modules/media/media-animation.sh",
+        "escape": true,
+        "tooltip": false
+    },
+    "custom/media-time":{
+        "exec": "~/.config/waybar/custom_modules/media/media-time.sh",
+        "escape": true,
+        "tooltip": false,
+        "interval": 1
+    },
+    "custom/updates-status":{
+        "format": "🗘 {}",
+        "exec": "~/.config/waybar/custom_modules/updates/status.sh",
+        "interval" : 300,
+        "tooltip": false,
+        "return-type": "json",
+        "signal": 8,
+        "on-click": "bash -c '~/.config/waybar/custom_modules/updates/kitty.sh && pkill -RTMIN+8 waybar'" 
+        
+    },
+    "custom/notifications":
+    {
+        "format": "ⓘ",
+        "on-click": "bash -c 'swaync-client -t -sw'",
+        "tooltip": false,
+        "escape": true
+    }
+}   

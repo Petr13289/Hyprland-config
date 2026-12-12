@@ -1,0 +1,27 @@
+
+[
+        {
+    "output": "HDMI-A-1",
+    "layer": "top",
+    "modules-center": ["hyprland/workspaces"],
+    "modules-right": ["group/KDECONNECT", "network","memory", "cpu","bluetooth","pulseaudio",  "clock", "custom/power"],
+    "sway/window": {
+        "max-length": 50
+    },
+    "include": "/home/El_Pepe/.config/waybar/config_modules.jsonc"
+        },
+        {
+    "output": "HDMI-A-2",
+    "layer": "top",
+    "modules-left": ["group/media"],
+    "modules-center": ["hyprland/workspaces"],
+    "modules-right": ["custom/notifications","custom/updates-status","pulseaudio","clock"],
+    "sway/window": {
+        "max-length": 50
+    },
+    "include": "/home/El_Pepe/.config/waybar/config_modules.jsonc"
+        }
+  
+
+]
+
